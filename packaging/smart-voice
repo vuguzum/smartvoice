@@ -1,0 +1,4 @@
+#!/bin/sh
+# Сценарий запуска Smart Voice из пакета Debian: системный Python, приложение и
+# библиотека распознавания лежат в /usr/lib/smart-voice.
+exec env PYTHONPATH=/usr/lib/smart-voice HANDY2_LIB_DIR=/usr/lib/smart-voice/lib LD_LIBRARY_PATH=/usr/lib/smart-voice/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH} /usr/bin/python3 -m handy2 "$@"

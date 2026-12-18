@@ -1,0 +1,6 @@
+#!/bin/sh
+# После установки и обновления пакета: обновить кэш значков GNOME.
+set -e
+if [ -x /usr/bin/gtk-update-icon-cache ]; then
+    gtk-update-icon-cache -f -t /usr/share/icons/hicolor >/dev/null 2>&1 || true
+fi

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Smart Voice
+Name[ru]=Smart Voice
+Comment=Voice input with a held hotkey
+Comment[ru]=Голосовой ввод с удержанием клавиши
+Exec=smart-voice
+Icon=smart-voice
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=voice;dictation;speech;whisper;
+Keywords[ru]=голос;диктовка;распознавание;речь;
+StartupNotify=false

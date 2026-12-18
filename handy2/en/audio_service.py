@@ -1,0 +1,15 @@
+MESSAGES = {
+    "звуковой сервер недоступен: {}": "sound server is unavailable: {}",
+    "системный источник записи не определён: {}": "default recording source not detected: {}",
+    "системный источник записи не задан": "no default recording source is set",
+    "источники записи звукового сервера не найдены": "no recording sources found on the sound server",
+    "устройство записи «{}» не найдено среди устройств звука": "recording device \"{}\" not found among audio devices",
+    "устройства записи с именем «{}» нет": "there is no recording device named \"{}\"",
+    "имя «{}» подходит нескольким устройствам: {}. Укажите точнее": "\"{}\" matches several devices: {}. Be more specific",
+    "устройство записи перестало давать данные, возможно, оно отключено": "recording device stopped delivering data, it may have been disconnected",
+    "запись не начата: {}": "recording did not start: {}",
+    "запись начата, устройство {}": "recording started, device {}",
+    "устройство записи не отвечает дольше {:g} с при открытии": "recording device did not respond for {:g} s while opening",
+    "устройство записи не открыто: {}": "recording device not opened: {}",
+    "ошибка: {}": "error: {}",
+}

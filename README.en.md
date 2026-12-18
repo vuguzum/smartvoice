@@ -86,13 +86,12 @@ The command `smart-voice` comes with the package; when running from the sources 
 | `smart-voice` | start with no window open: tray icon, hotkey, recording window |
 | `smart-voice --settings` | start and open the settings window at once |
 | `smart-voice --version` | show the version |
-| `kill <pid>` | quit the application (the `SIGTERM` signal) |
+The application quits through “Exit” in the tray icon menu.
 
-Start in the background and stop:
+Start in the background:
 
 ```
 smart-voice >/dev/null 2>&1 &
-pkill -TERM -f "python3 -m handy2"
 ```
 
 The tray icon menu: "Disable" (or "Enable"), "Settings", "Quit".
